@@ -1,0 +1,403 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Option1 Linked To,Option2 Name,Option2 Value,Option2 Linked To,Option3 Name,Option3 Value,Option3 Linked To,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Variant Barcode,Image Src,Image Position,Image Alt Text,Gift Card,SEO Title,SEO Description,Google Shopping / Google Product Category,Google Shopping / Gender,Google Shopping / Age Group,Google Shopping / MPN,Google Shopping / Condition,Google Shopping / Custom Product,Google Shopping / Custom Label 0,Google Shopping / Custom Label 1,Google Shopping / Custom Label 2,Google Shopping / Custom Label 3,Google Shopping / Custom Label 4,Pet dietary requirements (product.metafields.shopify.pet-dietary-requirements),Pet food flavor (product.metafields.shopify.pet-food-flavor),Pet food form (product.metafields.shopify.pet-food-form),Variant Image,Variant Weight Unit,Variant Tax Code,Cost per item,Status
+dog-chew-toy-ring,Durable Chew Ring Toy for Dogs,"<p>A tough and satisfying chew toy for powerful chewers. The ring shape is easy for dogs to hold, and the durable, non-toxic material is designed to withstand hours of chewing.</p><ul>
+<li>
+<strong>For Power Chewers:</strong> Made from extra-tough, durable rubber.</li>
+<li>
+<strong>Easy to Grip:</strong> The ring shape is perfect for dogs to hold and chew.</li>
+<li>
+<strong>Promotes Dental Health:</strong> Helps to clean teeth and massage gums.</li>
+</ul>",ToughPaws,Uncategorized,Dog Toy,"chew toy, dog, durable, ring, toy",true,Title,Default Title,,,,,,,,TP-CH-R01,0.0,shopify,90,deny,manual,320.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/unnamed.png?v=1754047176,1,"",false,,,,,,,,,,,,,,,,,,kg,,,active
+cat-food-topper-chicken,Meal Topper for Cats - Freeze-Dried Chicken (50g),"<p>Boost your cat's meal with a sprinkle of pure, freeze-dried chicken. This meal topper adds a burst of flavor and protein to dry or wet food, enticing even the pickiest eaters.</p><ul>
+<li>
+<strong>Increases Palatability:</strong> Perfect for picky eaters.</li>
+<li>
+<strong>Single Ingredient:</strong> Just 100% freeze-dried chicken.</li>
+<li>
+<strong>Adds Nutrition:</strong> A great source of high-quality protein.</li>
+</ul>",TopperTastes,Uncategorized,Cat Food,"cat, chicken, food, freeze-dried, topper",true,Title,Default Title,,,,,,,,TT-CT-C50,50.0,shopify,120,deny,manual,450.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/Gemini_Generated_Image_2votqe2votqe2vot.png?v=1754047327,1,"",false,,,,,,,,,,,,,,,,,,kg,,,active
+dog-boots-waterproof,Waterproof Dog Boots (Set of 4) - Medium,"<p>Protect your dog's paws from hot pavement, sharp rocks, and wet conditions. These waterproof boots feature a rugged, anti-slip sole for traction and adjustable straps for a secure fit.</p><ul>
+<li>
+<strong>Protects Paws:</strong> Shields paws from hot, cold, and rough surfaces.</li>
+<li>
+<strong>Anti-Slip Sole:</strong> Provides traction and stability.</li>
+<li>
+<strong>Secure &amp; Comfortable:</strong> Adjustable straps ensure the boots stay on.</li>
+</ul>",PawTectors,Uncategorized,Dog Accessories,"accessories, boots, dog, paw protection, waterproof",true,Title,Default Title,,,,,,,,PT-BO-M01,0.0,shopify,80,deny,manual,899.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/Gemini_Generated_Image_18f3bv18f3bv18f3.png?v=1754047469,1,"",false,,,,,,,,,,,,,,,,,,kg,,,active
+cat-bed-cave,Cozy Cat Cave Bed,"<p>A warm and secure hideaway for your cat. This soft, enclosed cave bed provides a private, cozy space for your cat to nap and feel safe. The plush interior is perfect for snuggling.</p><ul>
+<li>
+<strong>Provides Security:</strong> The enclosed design helps cats feel safe and secure.</li>
+<li>
+<strong>Warm &amp; Cozy:</strong> Soft, insulating material keeps your cat warm.</li>
+<li>
+<strong>Cushioned Pillow:</strong> Removable pillow for easy cleaning.</li>
+</ul>",ComfyKitty,Uncategorized,Cat Accessories,"accessories, bed, cat, cave, cozy",true,Title,Default Title,,,,,,,,CK-CB-01,0.0,shopify,70,deny,manual,1199.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/Gemini_Generated_Image_s91lqts91lqts91l.png?v=1754047558,1,"",false,,,,,,,,,,,,,,,,,,kg,,,active
+dog-water-bottle-travel,Portable Dog Water Bottle for Travel,"<p>Keep your dog hydrated on the go! This portable water bottle features a one-hand operation—press the button to release water into the attached bowl. Any unused water can drain back into the bottle. Leak-proof design.</p><ul>
+<li>
+<strong>One-Hand Operation:</strong> Easy to use while walking your dog.</li>
+<li>
+<strong>Leak-Proof &amp; Portable:</strong> Perfect for hikes, walks, and road trips.</li>
+<li>
+<strong>No Water Waste:</strong> Unused water drains back into the bottle.</li>
+</ul>",HydratePup,Uncategorized,Pet Travel,"dog, portable, travel, water bottle",true,Title,Default Title,,,,,,,,HP-WB-01,0.0,shopify,100,deny,manual,699.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/Gemini_Generated_Image_al9zxeal9zxeal9z.png?v=1754047637,1,"",false,,,,,,,,,,,,,,,,,,kg,,,active
+cat-dancer-toy,Cat Dancer Wire Toy,"<p>The original interactive cat toy! A simple yet irresistible toy featuring a flexible steel wire and rolled cardboard pieces. Its unique dancing motion will drive your cat wild with excitement.</p><ul>
+<li>
+<strong>Highly Engaging:</strong> The bouncing, dancing motion is irresistible to cats.</li>
+<li>
+<strong>Simple &amp; Durable:</strong> A classic toy that lasts for years.</li>
+<li>
+<strong>Promotes Exercise:</strong> A great way to keep your cat active and entertained.</li>
+</ul>",CatDancer,Uncategorized,Cat Toy,"cat, dancer, interactive, toy, wire",true,Title,Default Title,,,,,,,,CD-WT-01,0.0,shopify,300,deny,manual,150.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/Gemini_Generated_Image_z1z67cz1z67cz1z6_b0324c3f-d4b0-4a78-9569-c30be6e25479.png?v=1754047715,1,"",false,,,,,,,,,,,,,,,,,,kg,,,active
+dog-bandana-checkered,Classic Checkered Dog Bandana,"<p>Add a touch of style to your dog's look with this classic checkered bandana. Made from soft, breathable cotton, it's comfortable for all-day wear. Simply tie it around your dog's neck for an instant cute look.</p><ul>
+<li>
+<strong>Stylish Design:</strong> Classic red and black checkered pattern.</li>
+<li>
+<strong>Soft Cotton:</strong> Breathable and comfortable for your pet.</li>
+<li>
+<strong>Easy to Wear:</strong> Simply tie for a perfect fit.</li>
+</ul>",DapperDog,Uncategorized,Dog Accessories,"accessories, bandana, dog, fashion",true,Title,Default Title,,,,,,,,DD-BA-C01,0.0,shopify,250,deny,manual,199.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/Gemini_Generated_Image_lsnaxjlsnaxjlsna.png?v=1754047835,1,"",false,,,,,,,,,,,,,,,,,,kg,,,active
+cat-food-pate-salmon,Gourmet Cat Food Pâté - Salmon (85g can),"<p>A smooth, delicious pâté made with real salmon. This grain-free recipe provides a high-protein, moisture-rich meal that is both nutritious and delectable for your discerning cat.</p><ul>
+<li>
+<strong>Grain-Free Recipe:</strong> Ideal for cats with grain sensitivities.</li>
+<li>
+<strong>Smooth Pâté Texture:</strong> Easy for cats of all ages to enjoy.</li>
+<li>
+<strong>High-Moisture Content:</strong> Supports urinary tract health and hydration.</li>
+</ul>",FelineFavs,Uncategorized,Cat Food,"cat, food, pate, salmon, wet food",true,Title,Default Title,,,,,,,,FF-CF-SP85,85.0,shopify,200,deny,manual,75.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/Gemini_Generated_Image_rvnmp4rvnmp4rvnm.png?v=1754047928,1,"",false,,,,,,,,,,,,,,,,,,kg,,,active
+dog-squeaky-toy-plush,Plush Squeaky Toy for Dogs - Monkey,"<p>A soft and cuddly companion with a fun squeaker inside! This plush monkey toy is perfect for gentle play and snuggling. The squeaker adds excitement to keep your dog engaged.</p><ul>
+<li>
+<strong>Soft &amp; Cuddly:</strong> Great for snuggling and gentle play.</li>
+<li>
+<strong>Internal Squeaker:</strong> Entices play and satisfies natural instincts.</li>
+<li>
+<strong>Durable Stitching:</strong> Made to last longer than average plush toys.</li>
+</ul>",CuddlePals,Uncategorized,Dog Toy,"dog, monkey, plush, squeaky, toy",true,Title,Default Title,,,,,,,,CP-PT-M01,0.0,shopify,120,deny,manual,320.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/Gemini_Generated_Image_9bxe3q9bxe3q9bxe.png?v=1754048386,1,"",false,,,,,,,,,,,,,,,,,,kg,,,active
+cat-grooming-gloves,Pet Grooming Gloves (One Pair),"<p>Groom your pet while you pet them! These flexible gloves feature soft rubber tips that gently remove loose fur and dander. Perfect for cats and dogs who are anxious about traditional brushes.</p><ul>
+<li>
+<strong>Gentle &amp; Effective:</strong> Removes loose hair like a magnet.</li>
+<li>
+<strong>Reduces Shedding:</strong> Keeps your home cleaner.</li>
+<li>
+<strong>For Cats &amp; Dogs:</strong> Works on all coat types, long or short.</li>
+</ul>",GloveGroom,Uncategorized,Grooming,"cat, dog, gloves, grooming, shedding",true,Title,Default Title,,,,,,,,GG-GL-01,0.0,shopify,150,deny,manual,250.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/Gemini_Generated_Image_81mii81mii81mii8.png?v=1754048488,1,"",false,,,,,,,,,,,,,,,,,,kg,,,active
+flea-and-tick-shampoo,Flea & Tick Control Dog Shampoo (500ml),"<p>Protect your dog from pesky parasites. This powerful shampoo effectively kills fleas and ticks on contact while also cleaning and conditioning your dog's coat. Use as part of a complete flea and tick prevention plan.</p><ul>
+<li>
+<strong>Kills Fleas &amp; Ticks:</strong> Fast-acting formula provides immediate relief.</li>
+<li>
+<strong>Cleans &amp; Conditions:</strong> Leaves the coat soft and manageable.</li>
+<li>
+<strong>Prevents Re-infestation:</strong> Helps to keep pests away.</li>
+</ul>",FleaGuard,Uncategorized,Grooming,"dog, flea, grooming, shampoo, tick",true,Title,Default Title,,,,,,,,FG-SH-500,500.0,shopify,70,deny,manual,550.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/Gemini_Generated_Image_ez7beoez7beoez7b.png?v=1754048597,1,"",false,,,,,,,,,,,,,,,,,,kg,,,active
+dog-poop-bags-lavender,Lavender-Scented Dog Poop Bags (120 Bags),"<p>Make cleanup duties a little more pleasant. Our poop bags are strong, leak-proof, and feature a fresh lavender scent to mask odors. Comes with a handy dispenser that clips onto any leash.</p><ul>
+<li>
+<strong>Leak-Proof &amp; Strong:</strong> Dependable bags for clean and easy pickup.</li>
+<li>
+<strong>Lavender Scented:</strong> Helps to control unpleasant odors.</li>
+<li>
+<strong>Dispenser Included:</strong> Clips conveniently onto your leash.</li>
+</ul>",DoodyDuty,,Dog Supplies,"dog, poop bags, scented, supplies",false,Title,Default Title,,,,,,,,DD-PB-120,0.0,shopify,300,deny,manual,299.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_05ead9b6-af8d-4aa9-a7f1-d1dbf779c893.png?v=1754037161,1,A roll of lavender-scented dog poop bags with a dispenser.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+cat-window-perch,Cat Window Perch Hammock,"<p>The perfect sunbathing spot for your cat! This window perch provides a comfortable, elevated view for your cat to watch the world go by. Attaches securely to any window with strong suction cups.</p><ul>
+<li>
+<strong>Prime Sunbathing Spot:</strong> Cats love basking in the warm sun.</li>
+<li>
+<strong>Space-Saving Design:</strong> Doesn't take up valuable floor space.</li>
+<li>
+<strong>Strong &amp; Secure:</strong> Industrial-strength suction cups hold up to 15kg.</li>
+</ul>",SunnySeat,,Cat Accessories,"accessories, cat, hammock, window perch",false,Title,Default Title,,,,,,,,SS-WP-01,0.0,shopify,65,deny,manual,999.00,1100.00,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_dd53fc59-3316-446c-bf20-1cdb4f08e9a2.png?v=1754037159,1,A cat resting on a window perch hammock,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-cooling-mat-large,Pet Cooling Gel Mat - Large,"<p>Help your pet beat the heat! This cooling mat uses a pressure-activated, non-toxic gel that absorbs your dog's body heat to provide cooling relief without water or electricity. Durable and easy to clean.</p><ul>
+<li>
+<strong>Pressure-Activated Cooling:</strong> Starts working as soon as your pet lies down.</li>
+<li>
+<strong>No Water or Refrigeration Needed:</strong> Automatically recharges itself.</li>
+<li>
+<strong>Portable &amp; Convenient:</strong> Folds up for easy storage and travel.</li>
+</ul>",ChillPaws,,Dog Supplies,"cooling mat, dog, summer, supplies",false,Title,Default Title,,,,,,,,CP-CM-L01,0.0,shopify,50,deny,manual,1299.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_5651eba4-4fc7-410a-b9fb-46768ae7ed31.png?v=1754037157,1,A blue pet cooling gel mat for large dogs.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+kitten-food-tuna-400g,petSewa Kitten Food - Tuna Mousse (400g),"<p>A soft, smooth mousse specially formulated for a kitten's first year. Made with real tuna, this wet food is easy for tiny mouths to eat and provides the extra protein and nutrients kittens need to grow up strong and healthy.</p><ul>
+<li>
+<strong>Smooth Mousse Texture:</strong> Perfect for weaning kittens.</li>
+<li>
+<strong>High in Protein:</strong> Supports rapid growth and development.</li>
+<li>
+<strong>Nutrient-Dense:</strong> Formulated for the specific needs of kittens.</li>
+</ul>",petSewa,,Cat Food,"cat, food, kitten, tuna, wet food",false,Title,Default Title,,,,,,,,PS-KF-TU400,400.0,shopify,90,deny,manual,95.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_772dc580-ea61-4a9e-9bc2-673332d73e5f.png?v=1754037155,1,A can of petSewa Kitten Food in a smooth tuna mousse.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+puppy-food-chicken-1kg,petSewa Puppy Food - Chicken & Milk (1kg),"<p>Give your growing puppy the best start in life. Our formula is packed with high-quality protein from chicken, calcium from milk for strong bones, and DHA for brain development. Easy-to-chew small kibble.</p><ul>
+<li>
+<strong>Supports Healthy Growth:</strong> Balanced nutrition for growing puppies.</li>
+<li>
+<strong>DHA for Brain Development:</strong> Supports trainability and cognitive function.</li>
+<li>
+<strong>Calcium for Strong Bones:</strong> Essential for skeletal development.</li>
+</ul>",petSewa,,Dog Food,"1kg, chicken, dog, food, puppy",false,Title,Default Title,,,,,,,,PS-PF-CH1,1000.0,shopify,40,deny,manual,550.00,600.00,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_b492a104-3004-488f-8f58-a6d4b0d0de8e.png?v=1754037154,1,A bag of petSewa Puppy Food with chicken and milk flavor.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+fish-food-flakes-50g,Tropical Fish Food Flakes (50g),"<p>A nutritionally complete daily diet for all tropical fish. Our flakes are rich in protein and vitamins to support vibrant colors and healthy growth. They float longer, allowing fish to feed at their natural pace.</p><ul>
+<li>
+<strong>Color-Enhancing Formula:</strong> Brings out the natural, vibrant colors of your fish.</li>
+<li>
+<strong>High-Protein Diet:</strong> Promotes healthy growth and energy.</li>
+<li>
+<strong>Clear Water Formula:</strong> Does not cloud the water when used as directed.</li>
+</ul>",AquaFeast,,Fish Supplies,"fish, flakes, food, tropical",false,Title,Default Title,,,,,,,,AF-FF-50,50.0,shopify,200,deny,manual,150.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_0f0fe219-0c3d-4e7b-a14d-8989e8477d20.png?v=1754037152,1,A container of colorful tropical fish food flakes.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-car-seat-cover,Waterproof Car Seat Cover for Dogs,"<p>Protect your car seats from mud, fur, and scratches. This durable, waterproof seat cover is easy to install and fits most cars. Can be used as a hammock to keep your dog safely in the back seat.</p><ul>
+<li>
+<strong>Heavy-Duty &amp; Waterproof:</strong> Protects seats from all messes.</li>
+<li>
+<strong>Hammock Design:</strong> Keeps your dog secure and prevents them from jumping to the front.</li>
+<li>
+<strong>Easy to Install &amp; Clean:</strong> Installs in seconds and is machine washable.</li>
+</ul>",RideSafe,,Pet Travel,"car seat cover, dog, travel, waterproof",false,Title,Default Title,,,,,,,,RS-CSC-01,0.0,shopify,60,deny,manual,1599.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_3f98d953-7ca1-4bf4-bc81-26c6a7e2f483.png?v=1754037150,1,A black waterproof car seat cover for dogs,false,,,,,,,,,,,,,,,,,,kg,,,draft
+cat-litter-mat,Cat Litter Trapping Mat,"<p>Keep your floors clean! This litter mat features a unique mesh texture that traps litter from your cat's paws as they exit the litter box. The trapped litter can then be easily poured back in.
+</p><ul>
+<li>
+<strong>Traps Litter Effectively:</strong> Honeycomb design catches loose litter.</li>
+<li>
+<strong>Easy to Clean:</strong> Simply shake out or rinse off.</li>
+<li>
+<strong>Soft on Paws:</strong> Gentle material is comfortable for cats to walk on.</li>
+</ul>",CleanPaws,,Cat Supplies,"cat, litter mat, supplies, trapping",false,Title,Default Title,,,,,,,,CP-LM-01,0.0,shopify,100,deny,manual,599.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_9bad4424-1eea-40b1-b849-01942a65e4e5.png?v=1754037148,1,A grey cat litter trapping mat with a honeycomb design.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-nail-clippers,Safety Guard Dog Nail Clippers,"<p>Trim your dog's nails safely and easily at home. These clippers feature sharp, stainless steel blades for a clean cut and a safety guard to prevent over-cutting. The non-slip handle provides a secure grip.</p><ul>
+<li>
+<strong>Sharp Stainless Steel Blades:</strong> Ensures a quick, clean cut.</li>
+<li>
+<strong>Safety Stop Guard:</strong> Helps prevent cutting the nail too short.</li>
+<li>
+<strong>Ergonomic Handle:</strong> Comfortable and secure to hold.</li>
+</ul>",NailCare,,Grooming,"dog, grooming, nail clippers, trimmer",false,Title,Default Title,,,,,,,,NC-NC-01,0.0,shopify,180,deny,manual,380.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_6b42ad66-3eb9-43f1-8fc0-9dd7a8822502.png?v=1754037146,1,A pair of dog nail clippers with a safety guard.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+hamster-cage-large,Large Hamster Cage with Tunnels and Wheel,"<p>A complete habitat for your hamster or gerbil. This large cage provides plenty of room to explore and includes fun tunnels, a platform, and an exercise wheel to keep your small pet active and entertained.</p><ul>
+<li>
+<strong>Spacious &amp; Fun:</strong> Multi-level design with tubes and accessories.</li>
+<li>
+<strong>Deep Base:</strong> Allows for deep bedding for burrowing.</li>
+<li>
+<strong>Easy to Clean:</strong> The wire top unclips from the plastic base for easy access.</li>
+</ul>",HappyHabitats,,Small Pet,"cage, gerbil, hamster, small pet",false,Title,Default Title,,,,,,,,HH-HC-L01,0.0,shopify,20,deny,manual,2499.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_bbf6cc62-c130-4228-a44d-523a5049466d.png?v=1754037144,1,A large hamster cage with colorful tunnels and an exercise wheel.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+pet-carrier-airline-approved,Airline-Approved Soft Pet Carrier,"<p>Travel with your small pet in safety and comfort. This soft-sided carrier is airline-approved and features mesh panels for ventilation, a padded shoulder strap, and a washable fleece bed.</p><ul>
+<li>
+<strong>Airline Approved:</strong> Meets most airline under-seat requirements.</li>
+<li>
+<strong>Excellent Ventilation:</strong> Mesh windows on all sides for airflow.</li>
+<li>
+<strong>Comfortable &amp; Secure:</strong> Includes a soft fleece bed and locking zippers.</li>
+</ul>",JetSetPet,,Pet Travel,"airline approved, carrier, cat, dog, travel",false,Title,Default Title,,,,,,,,JSP-PC-01,0.0,shopify,40,deny,manual,1999.00,2200.00,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_7cb63d3f-396f-47d3-b4f2-5388eb092902.png?v=1754037143,1,A soft-sided,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-clicker-training,Dog Training Clicker with Wrist Strap,"<p>An effective tool for positive reinforcement training. The clicker makes a distinct sound to mark desired behaviors, making training faster and more fun. Comes with a comfortable wrist strap.</p><ul>
+<li>
+<strong>Clear Signal:</strong> Provides a consistent sound to mark good behavior.</li>
+<li>
+<strong>Speeds Up Training:</strong> Helps your dog understand what you're asking for.</li>
+<li>
+<strong>Ergonomic Design:</strong> Comfortable to hold and use.</li>
+</ul>",ClickerTrain,,Dog Supplies,"clicker, dog, supplies, training",false,Title,Default Title,,,,,,,,CT-CL-01,0.0,shopify,400,deny,manual,129.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_504d8b38-9598-4065-833f-7455c2e9946c.png?v=1754037141,1,A blue dog training clicker with a wrist strap.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+cat-food-bowl-ceramic,Ceramic Cat Food Bowl - Shallow,"<p>A stylish and whisker-friendly cat bowl. The shallow, wide design prevents whisker fatigue, making mealtime more comfortable for your cat. Made from durable, chew-proof ceramic. Dishwasher safe.</p><ul>
+<li>
+<strong>Whisker-Friendly Design:</strong> Shallow and wide to prevent whisker stress.</li>
+<li>
+<strong>Hygienic Ceramic:</strong> Easy to clean and does not harbor bacteria.</li>
+<li>
+<strong>Stylish &amp; Sturdy:</strong> A beautiful addition to your home.</li>
+</ul>",KittyDine,,Cat Supplies,"bowl, cat, ceramic, supplies, whisker fatigue",false,Title,Default Title,,,,,,,,KD-CB-C01,0.0,shopify,150,deny,manual,450.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_d51e6115-d6c4-49c7-bf83-f18d2e3d2567.png?v=1754037139,1,A shallow,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-food-bowl-steel,Stainless Steel Dog Food Bowl,"<p>A hygienic and durable food or water bowl for your pet. Made from high-quality stainless steel that is rust-resistant and dishwasher-safe. The non-slip rubber base prevents spills and sliding.</p><ul>
+<li>
+<strong>Hygienic &amp; Easy to Clean:</strong> Stainless steel resists bacteria.</li>
+<li>
+<strong>Non-Slip Base:</strong> Prevents the bowl from moving around during meals.</li>
+<li>
+<strong>Durable &amp; Long-Lasting:</strong> Won't crack or break like plastic bowls.</li>
+</ul>",DineWell,,Dog Supplies,"bowl, dog, stainless steel, supplies",false,Title,Default Title,,,,,,,,DW-DB-S01,0.0,shopify,300,deny,manual,299.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_82084b6d-6bc2-4fd6-8264-2eff95c71430.png?v=1754037137,1,A stainless steel dog food bowl with a rubber base.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+cat-tunnel-collapsible,Collapsible Cat Play Tunnel,"<p>A playground in a tube! This collapsible tunnel provides a fun space for your cat to hide, chase, and play. Features a crinkle material and a peephole for added excitement. Folds down for easy storage.</p><ul>
+<li>
+<strong>Hours of Fun:</strong> Appeals to a cat's instinct to hide and explore.</li>
+<li>
+<strong>Crinkle Sound:</strong> The crinkly fabric adds an extra layer of fun.</li>
+<li>
+<strong>Collapsible &amp; Portable:</strong> Easy to store away when not in use.</li>
+</ul>",PlayfulPet,,Cat Toy,"cat, collapsible, interactive, toy, tunnel",false,Title,Default Title,,,,,,,,PP-CT-T01,0.0,shopify,70,deny,manual,699.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_ea267569-a277-4773-b6eb-abdad18e9941.png?v=1754037135,1,A colorful collapsible play tunnel for cats.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-raincoat-yellow-large,Waterproof Dog Raincoat - Large (Yellow),"<p>Keep your dog dry and comfortable on rainy day walks. This lightweight, waterproof raincoat features a hood, adjustable belly strap, and a leash opening for convenience. The bright yellow color increases visibility.</p><ul>
+<li>
+<strong>Waterproof Material:</strong> Protects your dog from rain and wind.</li>
+<li>
+<strong>High Visibility:</strong> Bright color keeps your dog safe in low light.</li>
+<li>
+<strong>Easy to Wear:</strong> Simple to put on and take off.</li>
+</ul>",DryPaws,,Dog Accessories,"accessories, dog, large, raincoat, yellow",false,Title,Default Title,,,,,,,,DP-RC-L01,0.0,shopify,55,deny,manual,999.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_75a74ebc-c44a-44ac-afc2-b877e062aa45.png?v=1754037133,1,A yellow waterproof raincoat for a large dog.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+catnip-spray-100ml,Organic Catnip Spray (100ml),"<p>Rejuvenate old toys and encourage play with our potent, all-natural catnip spray. Made from pure, steam-distilled catnip oil. Simply spray on toys, scratching posts, or bedding to attract your cat.</p><ul>
+<li>
+<strong>100% Natural &amp; Potent:</strong> Made from organic catnip.</li>
+<li>
+<strong>Encourages Play:</strong> Makes toys and scratchers more appealing.</li>
+<li>
+<strong>Mess-Free:</strong> A great alternative to loose-leaf catnip.</li>
+</ul>",HappyNip,,Cat Supplies,"cat, catnip, organic, spray",false,Title,Default Title,,,,,,,,HN-CS-100,100.0,shopify,130,deny,manual,350.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_788158a7-b579-4276-800d-fd0f3c4298e7.png?v=1754037131,1,A spray bottle of organic catnip spray.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-rope-toy-ball,Cotton Rope Toy with Ball for Dogs,"<p>The perfect toy for fetch and tug-of-war! Made from tightly woven, 100% cotton rope that is durable and helps to clean your dog's teeth as they play. Features a tough tennis ball for added fun.</p><ul>
+<li>
+<strong>2-in-1 Toy:</strong> Great for both tugging and fetching.</li>
+<li>
+<strong>Cleans Teeth:</strong> The cotton fibers act like floss.</li>
+<li>
+<strong>Durable Construction:</strong> Built to last through many play sessions.</li>
+</ul>",TugNToss,,Dog Toy,"ball, dog, rope, toy, tug",false,Title,Default Title,,,,,,,,TNT-RT-B01,0.0,shopify,110,deny,manual,280.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_8e17ccbf-8bd6-4b4a-9c07-5bb18e1bccc3.png?v=1754037130,1,A durable cotton rope dog toy with a tennis ball attached.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+cat-food-chicken-1-2kg,petSewa Dry Cat Food - Real Chicken (1.2kg),"<p>A complete and balanced diet to support your cat's health from the inside out. Made with real chicken, this formula provides the protein and energy your adult cat needs to thrive.</p><ul>
+<li>
+<strong>Real Chicken #1 Ingredient:</strong> High-quality protein for strong muscles.</li>
+<li>
+<strong>Supports Healthy Skin &amp; Coat:</strong> Omega-6 fatty acids for a lustrous coat.</li>
+<li>
+<strong>Crunchy Kibble:</strong> Helps to reduce plaque buildup.</li>
+</ul>",petSewa,,Cat Food,"1.2kg, cat, chicken, dry food, food",false,Title,Default Title,,,,,,,,PS-CF-CH1.2,1200.0,shopify,45,deny,manual,550.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_f01e0904-1f0d-4d6d-bb86-03e6e9db615a.png?v=1754037128,1,A 1.2kg bag of petSewa dry cat food with real chicken.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-dental-chews-small,Dental Care Dog Chews - Small Breed (30 Pack),"<p>Promote good oral hygiene with these daily dental chews. The unique texture is clinically proven to reduce plaque and tartar buildup. Specially designed for small breed dogs.</p><ul>
+<li>
+<strong>Cleans Teeth:</strong> Unique texture scrubs away plaque.</li>
+<li>
+<strong>Freshens Breath:</strong> Helps combat bad doggy breath.</li>
+<li>
+<strong>Daily Oral Care:</strong> An easy way to support your dog's dental health.</li>
+</ul>",FreshBites,,Dog Treats,"chews, dental, dog, small breed, treats",false,Title,Default Title,,,,,,,,FB-DC-S30,0.0,shopify,100,deny,manual,599.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_9f94c63a-8a99-4342-9dda-482447803430.png?v=1754037126,1,A pack of green dental care chew sticks for small dogs.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+cat-litter-unscented-5kg,petSewa Clumping Cat Litter - Unscented (5kg),"<p>For sensitive cats (and owners!), our unscented clumping litter offers superior performance without any added fragrances. It provides excellent odor absorption and hard clumps for easy scooping.</p><ul>
+<li>
+<strong>Fragrance-Free:</strong> Perfect for cats and people sensitive to scents.</li>
+<li>
+<strong>Natural Odor Absorption:</strong> Activated carbon traps and locks in odors.</li>
+<li>
+<strong>99% Dust-Free:</strong> A clean and healthy choice.</li>
+</ul>",petSewa,,Cat Supplies,"5kg, cat, clumping, litter, unscented",false,Title,Default Title,,,,,,,,PS-CL-UN5,5000.0,shopify,50,deny,manual,499.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_e30fe209-2947-4b02-b903-7b6b9a6c96a2.png?v=1754037124,1,A 5kg bag of petSewa unscented clumping cat litter.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+interactive-dog-toy-puzzle,Interactive Puzzle Toy for Dogs,"<p>Challenge your dog's mind and reward them with treats! This interactive puzzle toy requires your dog to slide and lift compartments to find hidden treats, reducing boredom and encouraging problem-solving skills.</p><ul>
+<li>
+<strong>Fights Boredom:</strong> Keeps your dog mentally stimulated.</li>
+<li>
+<strong>Slows Down Eating:</strong> Can be used as a slow feeder for dogs who eat too fast.</li>
+<li>
+<strong>Durable &amp; Food-Safe:</strong> Made from high-quality, non-toxic materials.</li>
+</ul>",SmartyPaws,,Dog Toy,"dog, interactive, puzzle, toy, treat dispensing",false,Title,Default Title,,,,,,,,SP-PT-01,0.0,shopify,60,deny,manual,750.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_43df2665-c481-400a-b2d1-c2fd1697fa65.png?v=1754037122,1,An interactive puzzle toy for dogs that dispenses treats.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-harness-black-medium,No-Pull Dog Harness - Medium (Black),"<p>Enjoy more comfortable walks with the No-Pull Dog Harness. The front D-ring attachment gently discourages pulling by redirecting your dog's momentum. Padded for comfort and adjustable for a perfect fit.</p><ul>
+<li>
+<strong>Discourages Pulling:</strong> Front-clip design provides better control.</li>
+<li>
+<strong>Padded for Comfort:</strong> Prevents chafing and ensures comfort.</li>
+<li>
+<strong>Adjustable Straps:</strong> Four points of adjustment for a secure fit.</li>
+</ul>",ControlLeash,,Dog Accessories,"accessories, dog, harness, medium, no-pull",false,Title,Default Title,,,,,,,,CL-HA-M01,0.0,shopify,90,deny,manual,899.00,999.00,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_69d1204b-4254-4e85-b5a6-c48c18b5b366.png?v=1754037120,1,A black no-pull dog harness for medium-sized dogs.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+cat-treats-salmon,Soft & Chewy Cat Treats - Salmon Flavor (85g),"<p>A delicious, soft-textured treat that your cat will adore. Made with real salmon for a taste they can't resist. These chewy treats are perfect for training or just as a special reward.</p><ul>
+<li>
+<strong>Real Salmon:</strong> A protein-rich, flavorful ingredient.</li>
+<li>
+<strong>Soft &amp; Chewy Texture:</strong> Easy for cats of all ages to eat.</li>
+<li>
+<strong>Under 2 Calories Per Treat:</strong> A healthy way to spoil your cat.</li>
+</ul>",FelineFavs,,Cat Treats,"cat, salmon, soft, treats",false,Title,Default Title,,,,,,,,FF-CT-S85,85.0,shopify,150,deny,manual,120.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_2a370a13-1123-4963-a3e3-616a37642820.png?v=1754037119,1,A pouch of soft and chewy salmon-flavored cat treats.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-grooming-brush,Self-Cleaning Slicker Brush for Dogs,"<p>Grooming has never been easier! This slicker brush gently removes loose hair, tangles, and dander from your dog's coat. With the push of a button, the bristles retract for easy cleaning.</p><ul>
+<li>
+<strong>Reduces Shedding:</strong> Effectively removes undercoat and loose hair.</li>
+<li>
+<strong>Self-Cleaning Mechanism:</strong> Retracts bristles for effortless hair removal.</li>
+<li>
+<strong>Comfortable Grip:</strong> Ergonomic handle for longer grooming sessions.</li>
+</ul>",GroomEase,,Grooming,"brush, dog, grooming, shedding, slicker",false,Title,Default Title,,,,,,,,GE-BR-S01,0.0,shopify,120,deny,manual,399.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_ec48c7a0-3012-45f0-a561-99d580ff3bce.png?v=1754037117,1,A self-cleaning slicker brush for grooming dogs and reducing shedding.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+cat-collar-bell-blue,Adjustable Cat Collar with Bell - Blue,"<p>A safe and stylish collar for your curious cat. Features a breakaway buckle that releases if the collar gets snagged, and a small bell to help you keep track of your pet. Adjustable to fit most cats.</p><ul>
+<li>
+<strong>Breakaway Buckle:</strong> A crucial safety feature for cats.</li>
+<li>
+<strong>Removable Bell:</strong> Helps protect local wildlife and lets you hear your cat.</li>
+<li>
+<strong>Adjustable Size:</strong> Fits comfortably on kittens to adult cats.</li>
+</ul>",KittySafe,,Cat Accessories,"accessories, bell, breakaway, cat, collar",false,Title,Default Title,,,,,,,,KS-CC-B01,0.0,shopify,250,deny,manual,149.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_109972fe-4026-43ac-9300-c84a04851433.png?v=1754037115,1,A blue adjustable cat collar with a safety breakaway buckle and a small bell.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+puppy-training-pads,Puppy Training Pads - 50 Pack,"<p>Make house training easier with our super-absorbent puppy pads. Features a leak-proof plastic lining and an attractant to encourage your puppy to use the pad. Perfect for new puppies or senior dogs.</p><ul>
+<li>
+<strong>Super Absorbent Core:</strong> Locks in moisture and prevents leaks.</li>
+<li>
+<strong>Built-in Attractant:</strong> Helps speed up potty training.</li>
+<li>
+<strong>5-Layer Protection:</strong> Ensures your floors stay clean and dry.</li>
+</ul>",PeePeePads,,Dog Supplies,"dog, potty training, puppy, training pads",false,Title,Default Title,,,,,,,,PPP-TP-50,0.0,shopify,100,deny,manual,799.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_8afcf8d4-eec1-4e55-913c-10781779707d.png?v=1754037113,1,A pack of 50 super-absorbent puppy training pads.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-bed-medium-blue,Cozy Plush Dog Bed - Medium (Blue),"<p>Give your dog the gift of comfort. This cozy plush bed features a soft, cushioned sleeping area and raised bolsters for head and neck support. The perfect retreat for your loyal companion. Machine washable.</p><ul>
+<li>
+<strong>Ultra-Soft Plush:</strong> Provides warmth and comfort.</li>
+<li>
+<strong>Supportive Bolsters:</strong> Creates a sense of security and supports joints.</li>
+<li>
+<strong>Machine Washable:</strong> Easy to keep clean and fresh.</li>
+</ul>",ComfyCanine,,Dog Accessories,"accessories, bed, blue, dog, medium",false,Title,Default Title,,,,,,,,CC-DB-MB01,0.0,shopify,35,deny,manual,1499.00,1650.00,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_c528698c-6c89-44f6-bf5d-2366e336486b.png?v=1754037111,1,A cozy blue plush dog bed for medium-sized dogs.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+bird-food-mix-500g,Premium Bird Food Mix (500g),"<p>A nutritious and delicious seed mix for parrots, budgies, and other pet birds. Our premium mix contains a variety of seeds, grains, and fortified pellets to ensure your feathered friend gets a balanced diet.</p><ul>
+<li>
+<strong>Variety Seed Mix:</strong> Appeals to a wide range of pet birds.</li>
+<li>
+<strong>Vitamin Fortified:</strong> Supports vibrant feathers and overall health.</li>
+<li>
+<strong>Clean &amp; Dust-Free:</strong> High-quality seeds your bird will love.</li>
+</ul>",FeatherFeast,,Bird Supplies,"bird, budgie, food, parrot, seed mix",false,Title,Default Title,,,,,,,,FF-BF-M500,500.0,shopify,90,deny,manual,180.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_aab7d1f0-101e-4cbf-953b-3d58d9409e07.png?v=1754037109,1,A colorful premium bird food seed mix in a clear bag.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+cat-scratching-post,Sisal Cat Scratching Post with Toy,"<p>Save your furniture and satisfy your cat's natural urge to scratch! This sturdy post is wrapped in durable sisal rope, the perfect texture for scratching. Includes a dangling toy for extra fun.</p><ul>
+<li>
+<strong>Durable Sisal Rope:</strong> Promotes healthy scratching habits.</li>
+<li>
+<strong>Sturdy Base:</strong> Prevents tipping during use.</li>
+<li>
+<strong>Includes Dangling Toy:</strong> Adds an element of play to keep cats engaged.</li>
+</ul>",HappyClaws,,Cat Supplies,"cat, furniture, scratching post, sisal",false,Title,Default Title,,,,,,,,HC-SP-T01,0.0,shopify,25,deny,manual,1199.00,1300.00,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_9436562f-7b32-471d-88e9-f21885d8a43d.png?v=1754037107,1,A sisal cat scratching post with a dangling ball toy.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-treats-biscuits,Crunchy Milk-Bone Dog Biscuits (500g),"<p>The classic treat that dogs love! These crunchy biscuits help clean teeth and freshen breath. Fortified with vitamins and minerals, they are a wholesome and delicious reward for your good boy.</p><ul>
+<li>
+<strong>Classic Crunchy Texture:</strong> Helps remove plaque and tartar.</li>
+<li>
+<strong>Wholesome Ingredients:</strong> A healthy and tasty reward.</li>
+<li>
+<strong>Fortified with Vitamins:</strong> A treat you can feel good about giving.</li>
+</ul>",YummyBites,,Dog Treats,"biscuits, dental, dog, treats",false,Title,Default Title,,,,,,,,YB-DT-B500,500.0,shopify,80,deny,manual,220.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_d8286700-9b94-45ed-a35c-abc440524386.png?v=1754037105,1,A box of crunchy milk-bone style dog biscuits.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-leash-nylon-red,Classic Nylon Dog Leash - Red (6ft),"<p>A reliable and stylish leash for daily walks. Made from high-quality, durable nylon with a sturdy metal clasp for secure attachment to any collar. 6 feet long for the perfect balance of freedom and control.</p><ul>
+<li>
+<strong>Durable Nylon:</strong> Strong and weather-resistant.</li>
+<li>
+<strong>Secure Metal Clasp:</strong> Easy to use and provides a safe connection.</li>
+<li>
+<strong>Comfortable Handle:</strong> Padded loop for a comfortable grip.</li>
+</ul>",WalkEasy,,Dog Accessories,"accessories, dog, leash, nylon, red",false,Title,Default Title,,,,,,,,WE-LE-R01,0.0,shopify,200,deny,manual,249.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_a9784f2c-14af-4bff-bcfe-1ebaa95b98d6.png?v=1754037103,1,A classic red nylon dog leash with a metal clasp.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+cat-teaser-wand,Feather Teaser Wand Toy for Cats,"<p>Engage your cat's natural hunting instincts! This feather wand provides endless fun, encouraging your cat to leap, chase, and pounce. A great way to bond with your pet and keep them active.</p><ul>
+<li>
+<strong>Interactive Fun:</strong> Strengthens the bond between you and your cat.</li>
+<li>
+<strong>Encourages Exercise:</strong> Keeps indoor cats active and healthy.</li>
+<li>
+<strong>Natural Feathers:</strong> Irresistible to cats.</li>
+</ul>",PlayfulPet,,Cat Toy,"cat, feather, interactive, toy, wand",false,Title,Default Title,,,,,,,,PP-CT-W01,0.0,shopify,150,deny,manual,199.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_28251e02-6155-4cad-8043-a131ddbab8f5.png?v=1754037102,1,A colorful feather teaser wand toy for cats.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-shampoo-aloe,Natural Aloe Vera Dog Shampoo (500ml),"<p>A gentle, soothing bath experience for your dog. Our natural shampoo with Aloe Vera and Oatmeal helps to relieve dry, itchy skin while leaving the coat soft, clean, and shiny. pH-balanced for dogs.</p><ul>
+<li>
+<strong>Soothes Itchy Skin:</strong> Aloe Vera and Oatmeal provide natural relief.</li>
+<li>
+<strong>Tear-Free Formula:</strong> Gentle on the eyes and skin.</li>
+<li>
+<strong>Leaves Coat Soft &amp; Shiny:</strong> Conditions the fur as it cleans.</li>
+</ul>",PurePaws,,Grooming,"aloe vera, dog, grooming, natural, shampoo",false,Title,Default Title,,,,,,,,PP-SH-AV500,500.0,shopify,60,deny,manual,450.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_bba259d7-17f6-4a86-bc3b-3baddf3ff967.png?v=1754037100,1,A bottle of natural aloe vera dog shampoo.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+cat-litter-10kg,petSewa Clumping Cat Litter - Lavender Scent (10kg),"<p>Keep your home smelling fresh with petSewa's fast-clumping cat litter. The lavender scent provides excellent odor control, and the superior clumping action makes cleanup a breeze.</p><ul>
+<li>
+<strong>Superior Odor Control:</strong> Infused with a gentle lavender scent.</li>
+<li>
+<strong>Hard Clumping:</strong> Makes scooping easy and reduces waste.</li>
+<li>
+<strong>Low Dust Formula:</strong> Healthier for you and your cat.</li>
+</ul>",petSewa,,Cat Supplies,"10kg, cat, clumping, litter, scented",false,Title,Default Title,,,,,,,,PS-CL-LV10,10000.0,shopify,40,deny,manual,899.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_a6192ab1-afed-46a0-a80a-3dde9f2ec396.png?v=1754037098,1,A 10kg bag of petSewa clumping cat litter with a lavender scent.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-chew-toy-bone,Durable Rubber Chew Bone for Dogs,"<p>Designed for the toughest chewers! This rubber bone toy helps clean teeth, reduce plaque and tartar, and provides hours of entertainment. Made from non-toxic, pet-safe rubber.</p><ul>
+<li>
+<strong>Extremely Durable:</strong> Stands up to aggressive chewing.</li>
+<li>
+<strong>Promotes Dental Health:</strong> The textured surface helps clean teeth and gums.</li>
+<li>
+<strong>Reduces Anxiety:</strong> A great way to keep your dog occupied and reduce separation anxiety.</li>
+</ul>",ToughPaws,,Dog Toy,"bone, chew toy, dog, durable, toy",false,Title,Default Title,,,,,,,,TP-CH-B01,0.0,shopify,75,deny,manual,299.00,350.00,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_5ba170c3-dd63-4f94-87d8-c8ee5b4e40b5.png?v=1754037096,1,A red and blue durable rubber bone chew toy for dogs.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+cat-food-tuna-400g,petSewa Gourmet Cat Food - Ocean Tuna (400g),"<p>Treat your feline to the taste of the ocean! Our Gourmet Cat Food is made with real tuna in a savory jelly that cats find irresistible. Fortified with Taurine for healthy eyes and heart.</p><ul>
+<li>
+<strong>Real Tuna Flakes:</strong> High-quality protein source cats love.</li>
+<li>
+<strong>Taurine Enriched:</strong> Essential for feline heart and eye health.</li>
+<li>
+<strong>Wet Food:</strong> Helps with hydration.</li>
+</ul>",petSewa,,Cat Food,"cat, food, gourmet, tuna, wet food",false,Title,Default Title,,,,,,,,PS-CF-TU400,400.0,shopify,100,deny,manual,85.00,,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_20c1dfc8-de3b-4748-bfdf-40abdfc8eb63.png?v=1754037093,1,A can of petSewa Gourmet Cat Food with Ocean Tuna flavor.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-food-lamb-3kg,petSewa Premium Dog Food - Lamb & Veggies (3kg),"<p>A delicious and nutritious option for your furry friend. Our Lamb &amp; Veggies formula is perfect for dogs with sensitivities to chicken. Packed with protein and fiber to keep them healthy and active.</p><ul>
+<li>
+<strong>Hypoallergenic Formula:</strong> Great for dogs with common protein allergies.</li>
+<li>
+<strong>Rich in Fiber:</strong> Vegetables provide essential fiber for digestive health.</li>
+<li>
+<strong>3kg Bag:</strong> Great value for multi-dog households or stocking up.</li>
+</ul>",petSewa,,Dog Food,"3kg, dog, food, lamb, premium",false,Title,Default Title,,,,,,,,PS-DF-LA3,3000.0,shopify,30,deny,manual,1299.00,1400.00,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed_cd7c05c0-aa6c-4087-91b1-82611a49ad74.png?v=1754037091,1,A 3kg bag of petSewa Premium Dog Food with lamb and vegetables.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+dog-food-chicken-1kg,petSewa Premium Dog Food - Chicken & Rice (1kg),"<p>Give your dog the balanced nutrition they deserve with petSewa's Premium Chicken &amp; Rice formula. Made with real chicken as the first ingredient, this food supports strong muscles, a healthy digestive system, and a shiny coat.</p><ul>
+<li>
+<strong>High-Quality Protein:</strong> Builds and maintains lean muscle.</li>
+<li>
+<strong>Enriched with Vitamins:</strong> Contains essential vitamins and minerals for overall health.</li>
+<li>
+<strong>For All Breeds:</strong> A complete and balanced meal for adult dogs of all breeds.</li>
+</ul>",petSewa,,Dog Food,"1kg, chicken, dog, food, premium",false,Title,Default Title,,,,,,,,PS-DF-CH1,1000.0,shopify,50,deny,manual,499.00,550.00,true,true,,https://cdn.shopify.com/s/files/1/0726/1241/3637/files/removed.png?v=1754037088,1,A bag of petSewa Premium Dog Food with chicken flavor.,false,,,,,,,,,,,,,,,,,,kg,,,draft
+organic-dog-food-chicken-flavor,Cat Scratching Post Tower,"<p> Durable multi-level tower for cats to play, climb, and rest. Made with natural jute.</p>",PetSewa Store,Animals & Pet Supplies > Pet Supplies > Cat Supplies > Cat Furniture > Cat Trees & Towers,"","",true,Title,Default Title,,,,,,,,,0.0,shopify,0,deny,manual,2499.00,,true,true,"",https://cdn.shopify.com/s/files/1/0726/1241/3637/files/Cat_tower_groomer.jpg?v=1754031574,1,"",false,,,,,,,,,,,,,,high-protein,chicken,dry,,g,,,active
